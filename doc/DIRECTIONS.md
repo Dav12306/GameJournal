@@ -76,18 +76,18 @@ a few sentences per question would be ideal.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+I think I understand software development a bit more now because it geuineuinly makes you think about what you need to do to implement an idea. For example for my idea I had to think from the ground up, "what would I need?", "how would I code this part", "what component would I use?" for those parts I had to build up slowly and then finally I could see the part where I would test and figure out how to make my project better.
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+It made me really think about certain components that I breifly learned for the tests and then forgot about. This allowed me to actually look at API's and then figure out how to code (lol).
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+I think I geuinely did enjoy seeing a final end result. For once I didn't not know what I was doing, and didn't really look for a helping hand but I focused on what I could do and slowly figured out ways to make it better.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -95,25 +95,30 @@ a few sentences per question would be ideal.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+Figured out an easy way to start from the ground up. You include things you first think about, and as your building your project you can go to each file and edit things you think you will need. Kernal implementation was something I found fun, and then testing my code was something I figured out isn't as easy as I thought it would be because I am trying to make it fail.
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+Here is what I think I would say:
+Applied design-by-contract principles using preconditions, postconditions, and mathematical models.
+
+Used Github & VS Code to organize a project and fully come up with a project.
+
+Applied Java Programming concepts to a practical application, in this case being a Game Journal.
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+I think I still want to go into hardware, but I like coding and I like when I have the time to just sit down and code until I truly have an end result. I am interested in seeing how far I can take my coding skills. But I love hands on work too much to leave it for coding.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+I want to continue finding ways to implement hardware using coding, and then I want to include Grifski as a mentor, and then Drew Phillips an engineering professor. I had that both of these teachers have inspired me that there are still good people teaching me and people that actually care what I am up to and if I need help.
 
 ## Assignment Advice
 
@@ -179,3 +184,5 @@ With that said, since the type of student who will use "AI" on their component
 is unlikely to even read this section, a series of prompts are provided in the
 AGENTS.md file at the root of the repo. While the most desperate will
 certainly find workarounds, hopefully it gives everyone else a good laugh.
+
+// I read this :)
